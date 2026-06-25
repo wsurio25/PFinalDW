@@ -1,0 +1,31 @@
+{
+  "name": "gestor-finanzas-personales",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.mjs --host 127.0.0.1",
+    "build": "tsc -b && vite build --config vite.config.mjs --outDir dist-modern --emptyOutDir false",
+    "test": "vitest --environment jsdom --globals",
+    "test:run": "vitest run --environment jsdom --globals",
+    "preview": "vite preview --config vite.config.mjs --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.19"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@testing-library/jest-dom": "6.4.6",
+    "@testing-library/react": "16.0.0",
+    "@testing-library/user-event": "14.5.2",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "jsdom": "25.0.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.5.4",
+    "vitest": "2.1.1"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-modern
+.env
+.env.local
+coverage
+.npm-cache
+vite.config.d.ts
+*.tsbuildinfo
+vite-dev*.log
